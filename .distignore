@@ -1,0 +1,14 @@
+.git
+.github
+.gitignore
+.gitattributes
+.distignore
+INTERNAL_DOCUMENTATION.md
+README.md
+README.txt
+.wordpress-org
+node_modules
+vendor
+.DS_Store
+Thumbs.db
+*.log
