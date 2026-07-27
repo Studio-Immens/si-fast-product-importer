@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name:     SI Fast Product Importer for WooCommerce
+ * Plugin Name:     SI Fast Importer — AI-Powered Bulk Product Importer for WooCommerce
  * Plugin URI:      https://studioimmens.com/si-fast-product-importer
- * Description:     Import high-quality, pre-configured products into your WooCommerce store with just a few clicks. Includes AI-powered product generation, a vast product database, and one-click imports.
- * Version:         1.2.1
+ * Description:     Import 2000+ products into WooCommerce in seconds with AI generation. No CSV, no manual entry. Just search, click, and start selling.
+ * Version:         1.2.2
  * Author:          Studio Immens
  * Text Domain:     si-fast-product-importer
  * License:         GPLv2 or later

@@ -46,6 +46,8 @@ class AJAXHandler {
         // Settings/DB
         add_action( 'wp_ajax_sifp_sync_db', array( $this, 'sync_db' ) );
         add_action( 'wp_ajax_sifp_clear_logs', array( $this, 'clear_logs' ) );
+        // Lead capture
+        add_action( 'wp_ajax_sifp_lead_submit', array( $this, 'lead_submit' ) );
     }
 
     /**
@@ -198,6 +200,8 @@ class AJAXHandler {
             wp_send_json_error( $result->get_error_message() );
         }
 
+        update_option( 'sifp_review_triggered', true );
+
         wp_send_json_success( array(
             'id'  => $result,
             'url' => get_edit_post_link( $result, 'url' )
@@ -319,6 +323,43 @@ class AJAXHandler {
         } else {
             wp_send_json_error( __( 'Failed to sync database. Ensure the JSON file exists.', 'si-fast-product-importer' ) );
         }
+    }
+
+    /**
+     * Lead submit via AJAX
+     */
+    public function lead_submit() {
+        check_ajax_referer( 'sifp_lead_nonce', 'nonce' );
+        if ( ! current_user_can( 'manage_options' ) ) {
+            wp_send_json_error( 'Unauthorized', 403 );
+        }
+        $email = isset( $_POST['email'] ) ? sanitize_email( wp_unslash( $_POST['email'] ) ) : '';
+        $name  = isset( $_POST['name'] ) ? sanitize_text_field( wp_unslash( $_POST['name'] ) ) : '';
+        if ( empty( $email ) ) {
+            wp_send_json_error( 'Email is required.', 400 );
+        }
+        $leads = get_option( 'sifp_leads', array() );
+        $leads[] = array(
+            'name'        => $name,
+            'email'       => $email,
+            'source'      => 'si-fast-product-importer',
+            'lead_magnet' => 'Launch a WooCommerce Store with 1000+ Products in 48h',
+            'timestamp'   => current_time( 'mysql' ),
+        );
+        update_option( 'sifp_leads', $leads );
+        $webhook_url = get_option( 'sifp_lead_webhook_url', '' );
+        if ( ! empty( $webhook_url ) ) {
+            wp_remote_post( $webhook_url, array(
+                'body'    => array(
+                    'name'        => $name,
+                    'email'       => $email,
+                    'source'      => 'si-fast-product-importer',
+                    'lead_magnet' => 'Launch a WooCommerce Store with 1000+ Products in 48h',
+                ),
+                'timeout' => 10,
+            ) );
+        }
+        wp_send_json_success( array( 'message' => 'Thank you! Check your email for the free guide.' ) );
     }
 
     /**

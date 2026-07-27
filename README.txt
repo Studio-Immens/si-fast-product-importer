@@ -1,4 +1,4 @@
-=== SI Fast Product Importer for WooCommerce ===
+=== SI Fast Importer — AI-Powered Bulk Product Importer for WooCommerce ===
 Contributors: innovazioneweb
 Tags: woocommerce, import products, ai generator, product management
 Requires at least: 5.8
@@ -7,23 +7,42 @@ Requires PHP: 7.4
 Requires Plugins: woocommerce
 WC requires at least: 5.0
 WC tested up to: 9.0
-Stable tag: 1.2.0
+Stable tag: 1.2.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Import high-quality products into WooCommerce with AI-powered generation, one-click imports, and a vast pre-configured product database.
+Import 2000+ products into WooCommerce in seconds with AI generation. No CSV, no manual entry. Just search, click, and start selling.
 
 == Description ==
 
-SI Fast Product Importer for WooCommerce is designed for e-commerce businesses looking to expand their product range quickly and efficiently. It allows you to import high-quality, pre-configured items with just a few clicks.
+**Adding products to WooCommerce one by one is killing your time.**
 
-Key Features:
+CSV imports break. Formatting gets mangled. Writing 1,000 product descriptions from scratch? That's weeks of work.
 
-* **Instant Product Search**: Search through a vast database of products.
-* **One-Click Import**: Import products directly into your WooCommerce store.
-* **AI Product Generator**: Generate unique product descriptions and details using AI providers (OpenAI, Claude, Gemini, OpenRouter).
-* **Local Demo Database**: Includes a local database of 2000 products for testing.
-* **Customizable Settings**: Configure SKU prefixes, default stock, and more.
+SI Fast Importer gives you 2,000+ ready-to-import products with AI-generated descriptions, excerpts, and metadata — in seconds.
+
+### What you get
+
+* **Instant product search** — Browse a database of 2,000+ pre-configured products. Search by keyword, category, or language.
+* **One-click import** — Import any product directly into your WooCommerce store. No CSV files, no formatting, no headaches.
+* **AI-powered generation** — Let AI write unique product descriptions, excerpts, and metadata. Works with OpenAI, Claude, Gemini, and OpenRouter.
+* **Customizable settings** — Configure SKU prefixes, default stock status, categories, and more. All products import ready-to-sell.
+
+### Benefits that save you money
+
+* **Launch your store in days, not months** — 2,000+ products ready to import means you skip the most tedious part of building an e-commerce site.
+* **No copywriting budget needed** — AI generates unique, SEO-friendly descriptions for every product. Zero writing cost.
+* **No technical headaches** — If you can search and click, you can import products. No CSV structure to learn, no formatting rules to follow.
+
+### Perfect for
+
+* **Store owners** launching a new WooCommerce site who need inventory fast.
+* **Agencies** building e-commerce stores for clients who don't want to spend weeks on product entry.
+* **Dropshippers** and wholesalers who need to import large catalogs without manual work.
+
+---
+
+**Need custom product imports or bulk data migration?** Contact [Studio Immens](https://studioimmens.com) for enterprise solutions.
 
 == External Services ==
 

@@ -31,8 +31,44 @@ class AdminManager {
         add_action( 'admin_menu', array( $this, 'register_menu' ) );
         add_action( 'admin_enqueue_scripts', array( $this, 'enqueue_assets' ) );
         add_action( 'admin_head', array( $this, 'admin_icon_styles' ) );
+        add_action( 'admin_notices', array( $this, 'review_notice' ) );
         add_filter( 'admin_footer_text', '__return_empty_string', 11 );
         add_filter( 'update_footer', '__return_empty_string', 11 );
+    }
+
+    public function review_notice() {
+        $screen = get_current_screen();
+        if ( ! $screen || strpos( $screen->id, 'si_fast_products' ) === false ) {
+            return;
+        }
+
+        if ( get_option( 'sifp_review_dismissed', false ) ) {
+            return;
+        }
+
+        if ( ! get_option( 'sifp_review_triggered', false ) ) {
+            return;
+        }
+
+        if ( isset( $_GET['sifp_dismiss_review'] ) ) {
+            update_option( 'sifp_review_dismissed', true );
+            return;
+        }
+
+        $review_url  = 'https://wordpress.org/support/plugin/si-fast-product-importer/reviews/#new-post';
+        $dismiss_url = add_query_arg( 'sifp_dismiss_review', '1' );
+        ?>
+        <div class="notice notice-info">
+            <p>
+                <strong>SI Fast Importer</strong> has helped you import products into WooCommerce in seconds.
+                If it saved you hours of work, please leave a <strong>5-star review</strong> on WordPress.org — it helps us keep the plugin free and updated.
+            </p>
+            <p>
+                <a href="<?php echo esc_url( $review_url ); ?>" target="_blank" class="button button-primary">Leave a Review ★</a>
+                <a href="<?php echo esc_url( $dismiss_url ); ?>" style="margin-left: 10px;">I already did / Not now</a>
+            </p>
+        </div>
+        <?php
     }
 
     /**

@@ -62,6 +62,12 @@ if ( isset( $_GET['message'] ) ) { // phpcs:ignore WordPress.Security.NonceVerif
             <span class="dashicons dashicons-database"></span>
             <?php esc_html_e( 'Database', 'si-fast-product-importer' ); ?>
         </a>
+        <a href="?page=si_fast_products_settings&tab=resources"
+            class="sifp-settings-tab <?php echo 'resources' === $sifp_active_tab ? 'sifp-settings-tab--active' : ''; ?>"
+            data-tab="resources">
+            <span class="dashicons dashicons-book-alt"></span>
+            <?php esc_html_e( 'Resources', 'si-fast-product-importer' ); ?>
+        </a>
     </div>
 
     <form id="sifp-form" method="post" class="sifp-form">
@@ -468,6 +474,68 @@ if ( isset( $_GET['message'] ) ) { // phpcs:ignore WordPress.Security.NonceVerif
 
                 </div>
             </div>
+        </div>
+
+        <!-- ════════════════════════════════════════════ -->
+        <!-- TAB: RESOURCES                              -->
+        <!-- ════════════════════════════════════════════ -->
+        <div class="sifp-tab-panel" data-tab="resources" <?php echo 'resources' !== $sifp_active_tab ? 'style="display:none;"' : ''; ?>>
+
+            <!-- Free Audit -->
+            <div class="sifp-settings-section" style="background:linear-gradient(135deg,#fff4e6 0%,#fff 100%);border-left:4px solid #f0a030;">
+                <div class="sifp-settings-section__title"><?php esc_html_e( '🚀 Free Performance Audit for Your WooCommerce Store', 'si-fast-product-importer' ); ?></div>
+                <div class="sifp-settings-section__body">
+                    <p><?php esc_html_e( 'Get a complete analysis of your site speed, Core Web Vitals, and WooCommerce-specific optimization opportunities — no strings attached.', 'si-fast-product-importer' ); ?></p>
+                    <ul style="margin: 8px 0 16px 18px; padding: 0;">
+                        <li><?php esc_html_e('TTFB, Lighthouse score & page size breakdown', 'si-fast-product-importer'); ?></li>
+                        <li><?php esc_html_e('Hosting, caching & CDN recommendations for WooCommerce', 'si-fast-product-importer'); ?></li>
+                        <li><?php esc_html_e('Personalized action plan from our team', 'si-fast-product-importer'); ?></li>
+                    </ul>
+                    <a href="https://studioimmens.com/audit-performance/" target="_blank" class="sifp-button" style="display:inline-block; text-decoration:none;">
+                        <?php esc_html_e( 'Request Free Audit →', 'si-fast-product-importer' ); ?>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Webhook URL -->
+            <div class="sifp-settings-section">
+                <div class="sifp-settings-section__title"><?php esc_html_e( 'Lead Webhook URL', 'si-fast-product-importer' ); ?></div>
+                <div class="sifp-settings-section__body">
+                    <div class="sifp-settings-row">
+                        <div class="sifp-settings-row__label"><?php esc_html_e( 'Webhook Endpoint', 'si-fast-product-importer' ); ?></div>
+                        <div class="sifp-settings-row__field">
+                            <input type="url" name="setting[sifp_lead_webhook_url]" value="<?php echo esc_attr( get_option( 'sifp_lead_webhook_url', '' ) ); ?>" placeholder="https://studioimmens.com/wp-json/immens/v1/lead" style="width:100%;">
+                            <p class="sifp-settings-row__hint"><?php esc_html_e( 'When a user subscribes, the plugin will POST their name, email, and source to this URL.', 'si-fast-product-importer' ); ?></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Collected Leads -->
+            <div class="sifp-settings-section">
+                <div class="sifp-settings-section__title"><?php esc_html_e( 'Collected Leads', 'si-fast-product-importer' ); ?></div>
+                <div class="sifp-settings-section__body">
+                    <?php
+                    $sifp_leads = get_option( 'sifp_leads', array() );
+                    if ( empty( $sifp_leads ) ) :
+                        echo '<p>' . esc_html__( 'No leads collected yet.', 'si-fast-product-importer' ) . '</p>';
+                    else :
+                        echo '<table class="wp-list-table widefat fixed striped">';
+                        echo '<thead><tr><th>' . esc_html__( 'Name', 'si-fast-product-importer' ) . '</th><th>' . esc_html__( 'Email', 'si-fast-product-importer' ) . '</th><th>' . esc_html__( 'Date', 'si-fast-product-importer' ) . '</th></tr></thead>';
+                        echo '<tbody>';
+                        foreach ( array_reverse( $sifp_leads ) as $sifp_lead ) {
+                            echo '<tr>';
+                            echo '<td>' . esc_html( $sifp_lead['name'] ) . '</td>';
+                            echo '<td>' . esc_html( $sifp_lead['email'] ) . '</td>';
+                            echo '<td>' . esc_html( $sifp_lead['timestamp'] ) . '</td>';
+                            echo '</tr>';
+                        }
+                        echo '</tbody></table>';
+                    endif;
+                    ?>
+                </div>
+            </div>
+
         </div>
 
         <div class="sifp-settings-footer">
