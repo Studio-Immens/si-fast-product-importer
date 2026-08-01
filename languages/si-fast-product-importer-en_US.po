@@ -1,0 +1,803 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: si-fast-product-importer\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-01T11:51:53+02:00\n"
+"PO-Revision-Date: 2026-08-01T11:51:53+02:00\n"
+"Last-Translator: Studio Immens <info@studioimmens.com>\n"
+"Language-Team: Studio Immens\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: i18n-tool\n"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "%d products"
+msgstr "%d products"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Core/AIGenerator.php
+msgid "%s is not configured. Please add your API key in Settings."
+msgstr "%s is not configured. Please add your API key in Settings."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "- select -"
+msgstr "- select -"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "AI Assistant"
+msgstr "AI Assistant"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "AI Generation"
+msgstr "AI Generation"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "AI Providers"
+msgstr "AI Providers"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Core/AIGenerator.php
+msgid "AI call failed."
+msgstr "AI call failed."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Core/AIGenerator.php
+msgid "AI returned an invalid JSON format."
+msgstr "AI returned an invalid JSON format."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "API Key"
+msgstr "API Key"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Active AI Provider"
+msgstr "Active AI Provider"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "Add Attribute"
+msgstr "Add Attribute"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Add to gallery"
+msgstr "Add to gallery"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "All Sources"
+msgstr "All Sources"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Allergens:"
+msgstr "Allergens:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "An eye-catching summary..."
+msgstr "An eye-catching summary..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Are you sure you want to clear all logs?"
+msgstr "Are you sure you want to clear all logs?"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Are you sure you want to import %1$d products?"
+msgstr "Are you sure you want to import %1$d products?"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "At least one attribute must be present (even if empty)."
+msgstr "At least one attribute must be present (even if empty)."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "Basic Information"
+msgstr "Basic Information"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "Browse"
+msgstr "Browse"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "By Date"
+msgstr "By Date"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "By Name"
+msgstr "By Name"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "CLOSE"
+msgstr "CLOSE"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "CREATE PRODUCT"
+msgstr "CREATE PRODUCT"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Categories:"
+msgstr "Categories:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Integrations/ClaudeProvider.php
+msgid "Claude API Key is missing in settings."
+msgstr "Claude API Key is missing in settings."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Integrations/ClaudeProvider.php
+msgid "Claude API error"
+msgstr "Claude API error"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Clear Logs"
+msgstr "Clear Logs"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Cold, Hot..."
+msgstr "Cold, Hot..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Collected Leads"
+msgstr "Collected Leads"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Connection"
+msgstr "Connection"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AJAXHandler.php
+msgid "Connection failed. Check your API key and model."
+msgstr "Connection failed. Check your API key and model."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AJAXHandler.php
+msgid "Connection successful!"
+msgstr "Connection successful!"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Content generated successfully!"
+msgstr "Content generated successfully!"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Context"
+msgstr "Context"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "Create products with AI magic and modern interface."
+msgstr "Create products with AI magic and modern interface."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Creativity"
+msgstr "Creativity"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Custom Model (Optional)"
+msgstr "Custom Model (Optional)"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Custom Model (enter below)"
+msgstr "Custom Model (enter below)"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Custom model ID:"
+msgstr "Custom model ID:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "DB Table"
+msgstr "DB Table"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Database"
+msgstr "Database"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Database URLs"
+msgstr "Database URLs"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Database file not found. Please regenerate."
+msgstr "Database file not found. Please regenerate."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Database file synced to table successfully!"
+msgstr "Database file synced to table successfully!"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AJAXHandler.php
+msgid "Database synced successfully!"
+msgstr "Database synced successfully!"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Date"
+msgstr "Date"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Default Stock"
+msgstr "Default Stock"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Default status for imported/generated products"
+msgstr "Default status for imported/generated products"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Description:"
+msgstr "Description:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Draft"
+msgstr "Draft"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "E.g.: luxury steel watch, waterproof..."
+msgstr "E.g.: luxury steel watch, waterproof..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/ProductAISidebar.php
+msgid "E.g.: luxury, waterproof, black"
+msgstr "E.g.: luxury, waterproof, black"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Core/Plugin.php
+msgid "ERROR! SI Fast Product Importer needs the WooCommerce plugin installed and active to work properly."
+msgstr "ERROR! SI Fast Product Importer needs the WooCommerce plugin installed and active to work properly."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Email"
+msgstr "Email"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Empty"
+msgstr "Empty"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Error"
+msgstr "Error"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Error Logs"
+msgstr "Error Logs"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Core/Importer.php
+msgid "Error creating product: %s"
+msgstr "Error creating product: %s"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Error during AI call"
+msgstr "Error during AI call"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Error during import"
+msgstr "Error during import"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Error while clearing logs"
+msgstr "Error while clearing logs"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Excerpt:"
+msgstr "Excerpt:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/ProductAISidebar.php
+msgid "Extra Context"
+msgstr "Extra Context"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Failed to fetch products"
+msgstr "Failed to fetch products"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Core/Importer.php
+msgid "Failed to save product."
+msgstr "Failed to save product."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AJAXHandler.php
+msgid "Failed to sync database. Ensure the JSON file exists."
+msgstr "Failed to sync database. Ensure the JSON file exists."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/ProductAISidebar.php
+msgid "Fast AI Generator"
+msgstr "Fast AI Generator"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Fast Product Importer"
+msgstr "Fast Product Importer"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Founds:"
+msgstr "Founds:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Free Models"
+msgstr "Free Models"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "Full Description"
+msgstr "Full Description"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "GENERATE WITH AI"
+msgstr "GENERATE WITH AI"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Integrations/GeminiProvider.php
+msgid "Gemini API Key is missing in settings."
+msgstr "Gemini API Key is missing in settings."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Integrations/GeminiProvider.php
+msgid "Gemini API error"
+msgstr "Gemini API error"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/ProductAISidebar.php
+msgid "Generate product content using"
+msgstr "Generate product content using"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/ProductAISidebar.php
+msgid "Generate with AI"
+msgstr "Generate with AI"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Generating..."
+msgstr "Generating..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Generator"
+msgstr "Generator"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Get a complete analysis of your site speed, Core Web Vitals, and WooCommerce-specific optimization opportunities — no strings attached."
+msgstr "Get a complete analysis of your site speed, Core Web Vitals, and WooCommerce-specific optimization opportunities — no strings attached."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Global instruction for the AI voice tone"
+msgstr "Global instruction for the AI voice tone"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Hosting, caching & CDN recommendations for WooCommerce"
+msgstr "Hosting, caching & CDN recommendations for WooCommerce"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Import Selected"
+msgstr "Import Selected"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Import completed: %1$d success, %2$d failure."
+msgstr "Import completed: %1$d success, %2$d failure."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Import with Edited Values"
+msgstr "Import with Edited Values"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Importing..."
+msgstr "Importing..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Ingredients:"
+msgstr "Ingredients:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "JSON File"
+msgstr "JSON File"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Keyword:"
+msgstr "Keyword:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Languages:"
+msgstr "Languages:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Lead Webhook URL"
+msgstr "Lead Webhook URL"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Limit:"
+msgstr "Limit:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Local Database"
+msgstr "Local Database"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Local JSON DB"
+msgstr "Local JSON DB"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Local database regenerated and synced!"
+msgstr "Local database regenerated and synced!"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Logs cleared successfully!"
+msgstr "Logs cleared successfully!"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Lower = more precise, higher = more creative"
+msgstr "Lower = more precise, higher = more creative"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "Main Image URL"
+msgstr "Main Image URL"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "Media"
+msgstr "Media"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Menu Position"
+msgstr "Menu Position"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Message"
+msgstr "Message"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "Meta description for search engines..."
+msgstr "Meta description for search engines..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "Meta title for search engines..."
+msgstr "Meta title for search engines..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Model"
+msgstr "Model"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AJAXHandler.php
+msgid "Models refreshed."
+msgstr "Models refreshed."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "Name"
+msgstr "Name"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Core/AIGenerator.php
+msgid "No active AI provider found. Please configure one in Settings."
+msgstr "No active AI provider found. Please configure one in Settings."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "No leads collected yet."
+msgstr "No leads collected yet."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "No logs found."
+msgstr "No logs found."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "No products found matching your search."
+msgstr "No products found matching your search."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Not found"
+msgstr "Not found"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "One URL per line. Each endpoint must return a JSON with a \"result\" array of products."
+msgstr "One URL per line. Each endpoint must return a JSON with a \"result\" array of products."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Integrations/OpenAIProvider.php
+msgid "OpenAI API Key is missing in settings."
+msgstr "OpenAI API Key is missing in settings."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Integrations/OpenAIProvider.php
+msgid "OpenAI API error"
+msgstr "OpenAI API error"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Integrations/OpenRouterProvider.php
+msgid "OpenRouter API Key is missing in settings."
+msgstr "OpenRouter API Key is missing in settings."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Integrations/OpenRouterProvider.php
+msgid "OpenRouter API error"
+msgstr "OpenRouter API error"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Order:"
+msgstr "Order:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "PROD-001"
+msgstr "PROD-001"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Page:"
+msgstr "Page:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Pending Review"
+msgstr "Pending Review"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Personalized action plan from our team"
+msgstr "Personalized action plan from our team"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Please enter at least the product name"
+msgstr "Please enter at least the product name"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Plugin Settings"
+msgstr "Plugin Settings"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Position of the plugin in the WordPress admin menu"
+msgstr "Position of the plugin in the WordPress admin menu"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Prefix used for automatic SKU generation"
+msgstr "Prefix used for automatic SKU generation"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Premium Models"
+msgstr "Premium Models"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Preset loaded!"
+msgstr "Preset loaded!"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "Pricing and Inventory"
+msgstr "Pricing and Inventory"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "Product Attributes"
+msgstr "Product Attributes"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Product Defaults"
+msgstr "Product Defaults"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "Product Generator"
+msgstr "Product Generator"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/ProductAISidebar.php
+msgid "Product Name"
+msgstr "Product Name"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Product Status"
+msgstr "Product Status"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "Product Title"
+msgstr "Product Title"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "Product Variations"
+msgstr "Product Variations"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "Product name..."
+msgstr "Product name..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AJAXHandler.php
+msgid "Provider and model are required."
+msgstr "Provider and model are required."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AJAXHandler.php
+msgid "Provider not found."
+msgstr "Provider not found."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Published"
+msgstr "Published"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Rapid Import"
+msgstr "Rapid Import"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Refresh model list"
+msgstr "Refresh model list"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Regenerate Product DB"
+msgstr "Regenerate Product DB"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "Regular Price (€)"
+msgstr "Regular Price (€)"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Regular Price:"
+msgstr "Regular Price:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Remote Databases"
+msgstr "Remote Databases"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AJAXHandler.php
+msgid "Reply with ONLY the word: OK. No punctuation, no extra text, just OK."
+msgstr "Reply with ONLY the word: OK. No punctuation, no extra text, just OK."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Request Free Audit →"
+msgstr "Request Free Audit →"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Resources"
+msgstr "Resources"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Results per page. max value is 1000"
+msgstr "Results per page. max value is 1000"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "SAVE ALL SETTINGS"
+msgstr "SAVE ALL SETTINGS"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "SEARCH"
+msgstr "SEARCH"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "SEO Description"
+msgstr "SEO Description"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "SEO Optimization"
+msgstr "SEO Optimization"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "SEO Title"
+msgstr "SEO Title"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "SKU"
+msgstr "SKU"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "SKU Prefix"
+msgstr "SKU Prefix"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "SKU:"
+msgstr "SKU:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Sale Price:"
+msgstr "Sale Price:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Helpers/Functions.php
+msgid "Security check failed"
+msgstr "Security check failed"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Select All"
+msgstr "Select All"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Select Gallery Images"
+msgstr "Select Gallery Images"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Select Product Image"
+msgstr "Select Product Image"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Settings"
+msgstr "Settings"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Settings saved successfully!"
+msgstr "Settings saved successfully!"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "Short Description"
+msgstr "Short Description"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Source:"
+msgstr "Source:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Stickers:"
+msgstr "Stickers:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Stock quantity assigned to imported products"
+msgstr "Stock quantity assigned to imported products"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Sync File to DB Table"
+msgstr "Sync File to DB Table"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "TTFB, Lighthouse score & page size breakdown"
+msgstr "TTFB, Lighthouse score & page size breakdown"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Tags:"
+msgstr "Tags:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "Temperature:"
+msgstr "Temperature:"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Test Connection"
+msgstr "Test Connection"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "The local database contains demo products that you can search and import from the main page."
+msgstr "The local database contains demo products that you can search and import from the main page."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Timestamp"
+msgstr "Timestamp"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Tone Instruction"
+msgstr "Tone Instruction"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AJAXHandler.php
+msgid "Unauthorized"
+msgstr "Unauthorized"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "Use Image"
+msgstr "Use Image"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/generator.php
+msgid "Values (pipe separated)"
+msgstr "Values (pipe separated)"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "View JSON example"
+msgstr "View JSON example"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "Webhook Endpoint"
+msgstr "Webhook Endpoint"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "When a user subscribes, the plugin will POST their name, email, and source to this URL."
+msgstr "When a user subscribes, the plugin will POST their name, email, and source to this URL."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Core/Importer.php
+msgid "WooCommerce is not active."
+msgstr "WooCommerce is not active."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "all1, all2..."
+msgstr "all1, all2..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "cat1, cat2..."
+msgstr "cat1, cat2..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "e.g. Professional, Persuasive, Technical"
+msgstr "e.g. Professional, Persuasive, Technical"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/ProductAISidebar.php
+msgid "e.g. Wireless Headphones"
+msgstr "e.g. Wireless Headphones"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "e.g. gpt-4-turbo"
+msgstr "e.g. gpt-4-turbo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "e.g. my-custom-model"
+msgstr "e.g. my-custom-model"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "ing1, ing2..."
+msgstr "ing1, ing2..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "models"
+msgstr "models"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/includes/Admin/AdminManager.php
+msgid "products imported successfully!"
+msgstr "products imported successfully!"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "sticker1, sticker2..."
+msgstr "sticker1, sticker2..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "tag1, tag2..."
+msgstr "tag1, tag2..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "type a keyword"
+msgstr "type a keyword"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/main.php
+msgid "type a number"
+msgstr "type a number"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/si-fast-product-importer/pages/settings.php
+msgid "🚀 Free Performance Audit for Your WooCommerce Store"
+msgstr "🚀 Free Performance Audit for Your WooCommerce Store"
+
