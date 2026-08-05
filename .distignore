@@ -5,7 +5,6 @@
 .distignore
 INTERNAL_DOCUMENTATION.md
 README.md
-README.txt
 .wordpress-org
 node_modules
 vendor
