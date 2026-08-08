@@ -16,6 +16,7 @@
 - 🌐 **Studio Immens:** [studioimmens.com](https://studioimmens.com)
 - 📄 **Terms:** [studioimmens.com/termini-e-condizioni](https://studioimmens.com/termini-e-condizioni)
 - 🔒 **Privacy:** [studioimmens.com/privacy-policy](https://studioimmens.com/privacy-policy)
+- 📖 **Documentazione:** [docs.studioimmens.com/si-fast-product-importer](https://docs.studioimmens.com/si-fast-product-importer/)
 
 ---
 
