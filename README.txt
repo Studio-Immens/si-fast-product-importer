@@ -7,7 +7,7 @@ Requires PHP: 7.4
 Requires Plugins: woocommerce
 WC requires at least: 5.0
 WC tested up to: 9.0
-Stable tag: 1.2.5
+Stable tag: 1.2.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -103,6 +103,12 @@ Each AI provider has its own signup process. You can get free or paid API keys f
 6. Local database management tools.
 
 == Changelog ==
+
+= 1.2.6 =
+* SECURITY: remote database links and the lead webhook now use wp_safe_remote_get() and wp_safe_remote_post(), blocking loopback and private network addresses (SSRF).
+* SECURITY: settings are only saved for keys prefixed with sifp_. Previously any posted key was written to wp_options, including options owned by other plugins.
+* SECURITY: the product image in the detail modal is built through the DOM instead of string concatenation, preventing attribute injection in the admin panel.
+* SECURITY: the local database generator only runs under WP-CLI instead of executing on every include.
 
 = 1.2.0 =
 * Added WordPress.org SVN deploy automation via GitHub Actions.

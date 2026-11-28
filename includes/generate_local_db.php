@@ -156,4 +156,8 @@ function sifp_generate_local_db() {
 	echo "Generati " . count( $sifp_products ) . " prodotti in " . esc_html( $sifp_output_file ) . "\n";
 }
 
-sifp_generate_local_db();
+// Esecuzione solo da WP-CLI: la chiamata a top-level permetteva di rigenerare e
+// sincronizzare il DB locale in qualunque contesto includesse questo file.
+if ( defined( 'WP_CLI' ) && WP_CLI ) {
+	sifp_generate_local_db();
+}

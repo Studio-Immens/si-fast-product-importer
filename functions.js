@@ -477,7 +477,9 @@
             const $imgContainer = $modal.find('.sifp-detail-body-images');
             $imgContainer.empty();
             if (product.sifp_img) {
-                $imgContainer.append('<img src="' + product.sifp_img + '" class="sifp-detail-main-img">');
+                // Costruzione via DOM: la concatenazione in HTML permetteva a un URL
+                // con virgolette di iniettare attributi/eventi nel pannello admin.
+                $imgContainer.append($('<img class="sifp-detail-main-img">').attr('src', product.sifp_img));
             }
             if (product.sifp_gallery) {
                 const gallery = product.sifp_gallery.split(',');

@@ -103,6 +103,12 @@ if ( ! function_exists( 'sifp_save_settings' ) ) {
         if ( isset( $_POST[ $args_name ] ) && is_array( $_POST[ $args_name ] ) ) {
             foreach ( wp_unslash( $_POST[ $args_name ] ) as $key => $value ) { // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
                 $sanitized_key = sanitize_key( $key );
+
+                // Whitelist: senza questo qualsiasi chiave POST scriverebbe in wp_options,
+                // incluse option di altri plugin (rilevante in catene CSRF/XSS verso l'admin).
+                if ( 0 !== strpos( $sanitized_key, 'sifp_' ) ) {
+                    continue;
+                }
                 
                 // Specific sanitization based on setting key
                 switch ( $sanitized_key ) {

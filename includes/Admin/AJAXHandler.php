@@ -122,7 +122,7 @@ class AJAXHandler {
                         's'          => $args['s'],
                     ), $base_url );
     
-                    $response = wp_remote_get( $url, array('timeout' => 15) );
+                    $response = wp_safe_remote_get( $url, array('timeout' => 15) );
     
                     if ( ! is_wp_error( $response ) ) {
                         $data = json_decode( wp_remote_retrieve_body( $response ), true );
@@ -349,7 +349,7 @@ class AJAXHandler {
         update_option( 'sifp_leads', $leads );
         $webhook_url = get_option( 'sifp_lead_webhook_url', '' );
         if ( ! empty( $webhook_url ) ) {
-            wp_remote_post( $webhook_url, array(
+            wp_safe_remote_post( $webhook_url, array(
                 'body'    => array(
                     'name'        => $name,
                     'email'       => $email,
